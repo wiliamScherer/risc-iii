@@ -6,7 +6,7 @@ RISC-III is an open-source computer architecture built on **balanced ternary**. 
 
 The project aims to grow a complete, coherent stack on top of that foundation:
 
-- **ISA specification:** the instruction set architecture (`ISA.md`, in draft).
+- **ISA specification:** the instruction set architecture ([`ISA.md`](ISA.md), Draft 0.2).
 - **Emulator:** a reference emulator written in Rust.
 - **Assembler:** for RISC-III assembly.
 - **Trust:** a programming language designed for the architecture.
@@ -21,11 +21,11 @@ RISC-III prioritizes architectural coherence and simplicity over performance and
 
 ## Documents
 
-The canon is being written. These companion documents are forthcoming:
+The canon is being written.
 
-- `MANIFESTO.md`: why ternary, and the project's philosophy.
-- `ISA.md`: the normative instruction set specification.
-- `ABI.md`: calling conventions and the application binary interface.
+- [`ISA.md`](ISA.md): the normative instruction set specification. Draft 0.2, under review by the council.
+- `MANIFESTO.md`: why ternary, and the project's philosophy. Forthcoming.
+- `ABI.md`: calling conventions and the application binary interface. Forthcoming.
 
 ## License
 
